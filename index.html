@@ -1,43 +1,234 @@
+
+<!DOCTYPE html>
 <html>
-    <head>
-        <title>Aroma</title>
-        <link rel="stylesheet" href="styles/about.css">
-        <link rel="stylesheet" href="styles/search.css">
-        
-    </head>
-    <body>
-        <div class="account-section">
-            
-                <div class="menu-cont"><button class="menu-button"><img src="icons/menu-icon.svg" class="menu-img"></button></div>
-                <div class="name-cont"><h1 class="aroma-name">Aroma</h1></div>
-                <div class="navigation">
-                    <a href="#home">Home</a>
-                    <a href="#brand">Brand</a>
-                    <a href="#aboutus">About Us</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                
-                <div class="profile-cont"><button class="profile-button"><img src="icons/profile-icon.jpg" class="profile-img"></button></div>
-            
-            
-        </div>
-    <!-- search-bar --> 
-        <div>    
-            <input type="text" placeholder="Search" class="search-bar">
-            <button>search</button>
-            <button>voice</button>
-        </div>
-    <!-- perfumes for -->
-        <p>perfumes for..</p>
-        <div>
-            <button>women</button>
-            <button>men</button>
-            <button>children</button>
-        </div>
-        <p>brands..</p>
-        <div>
-            
+<head>
+    <title>Aroma - Perfume Store</title>
+
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+    <!-- HEADER SECTION -->
+    <header class="header">
+
+        <button class="menu-icon" id="menuBtn">☰</button>
+
+        <h1 class="logo">Aroma<span>.</span></h1>
+
+        <div class="header-right">
+            <button class="cart-btn" id="cartBtn">
+                🛒 Cart <span id="cartCount">0</span>
+            </button>
+
+            <button class="profile-btn">👤</button>
         </div>
 
-    </body>
+    </header>
+
+    <!-- NAVIGATION SECTION -->
+    <nav class="navigation" id="navigation">
+
+        <a href="index.html" class="active">Home</a>
+        <a href="category.html">Categories</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+
+    <!-- SEARCH SECTION -->
+    <section class="search-section">
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search your favourite perfume..."
+            >
+
+            <button id="searchBtn">⌕</button>
+
+            <button id="voiceBtn">🎙</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h4>DISCOVER YOUR SIGNATURE SCENT</h4>
+
+            <h1>Fragrance that<br>
+                defines <span>you.</span>
+            </h1>
+
+            <p>
+                Explore beautiful fragrances from
+                the world's favourite perfume brands.
+            </p>
+
+            <a href="category.html" class="shop-btn">
+                Shop Now →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700"
+                alt="Perfume bottle"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- BRAND SECTION -->
+    <section class="brand-section">
+
+        <h2>Explore Our Brands</h2>
+
+        <p class="subtitle">
+            Discover fragrances from your favourite brands
+        </p>
+
+        <div class="brand-container" id="brandContainer">
+
+            <button class="brand-button"><img src="icons/fastrack-logo.jpg" class="brand-img"></button>
+            <button class="brand-button"><img src="icons/house-logo.jpg" class="brand-img"></button>
+            <button class="brand-button"><img src="icons/wildstone-logo.jpg" class="brand-img"></button>
+            <button class="brand-button"><img src="icons/skinn-logo.png" class="brand-img"></button>
+            <button class="brand-button"><img src="icons/tomford-logo.png" class="brand-img"></button>
+            <button class="brand-button"><img src="icons/versace-logo.jpg" class="brand-img"></button>
+            <button class="brand-button"><img src="icons/calvin-logo.png" class="brand-img"></button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PRODUCTS SECTION -->
+    <section class="product-section">
+
+        <h2>Featured Perfumes</h2>
+
+        <p class="subtitle">
+            Find the perfect fragrance for every occasion
+        </p>
+
+        <div class="product-container" id="productContainer">
+
+            <div class="featured-container">
+
+                <!-- Product 1 -->
+                <div class="featured-card">
+                    <div class="product-image">
+                        <img src="images/dior-img.jpg" alt="Dior Sauvage">
+                    </div>
+                    <div class="product-details">
+                        <h3>Dior Sauvage</h3>
+                        <p>Dior</p>
+                        <h4>₹6,500</h4>
+                        <button onclick="addToCart(1)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="featured-card">
+                    <div class="product-image">
+                        <img src="images/chanel-img.jpg" alt="Chanel No. 5">
+                    </div>
+                    <div class="product-details">
+                        <h3>Chanel No. 5</h3>
+                        <p>Chanel</p>
+                        <h4>₹7,200</h4>
+                        <button onclick="addToCart(2)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="featured-card">
+                    <div class="product-image">
+                        <img src="images/versace-img.jpg" alt="Versace Bright Crystal">
+                    </div>
+                    <div class="product-details">
+                        <h3>Bright Crystal</h3>
+                        <p>Versace</p>
+                        <h4>₹2,800</h4>
+                        <button onclick="addToCart(3)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="featured-card">
+                    <div class="product-image">
+                        <img src="images/gucci-img.jpg" alt="Gucci Bloom">
+                    </div>
+                    <div class="product-details">
+                        <h3>Gucci Bloom</h3>
+                        <p>Gucci</p>
+                        <h4>₹4,500</h4>
+                        <button onclick="addToCart(4)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="featured-card">
+                    <div class="product-image">
+                        <img src="images/libre-img.jpg" alt="YSL Libre">
+                    </div>
+                    <div class="product-details">
+                        <h3>YSL Libre</h3>
+                        <p>Yves Saint Laurent</p>
+                        <h4>₹5,500</h4>
+                        <button onclick="addToCart(5)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="featured-card">
+                    <div class="product-image">
+                        <img src="images/lattafa-img.jpg" alt="Lattafa Khamrah">
+                    </div>
+                    <div class="product-details">
+                        <h3>Lattafa Khamrah</h3>
+                        <p>Lattafa</p>
+                        <h4>₹1,800</h4>
+                        <button onclick="addToCart(6)">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+      
+        </div>
+        <div class="view-all">
+            <a href="category.html">View All Products</a>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Aroma.</h2>
+
+        <p>Discover your signature fragrance with Aroma. <br>Explore timeless scents and find the perfect fragrance for every occasion</p>
+
+        <p>© 2026 Aroma. All rights reserved.</p>
+
+    </footer>
+
+
+    <script src="home.js"></script>
+
+</body>
 </html>
