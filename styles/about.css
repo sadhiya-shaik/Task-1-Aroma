@@ -1,0 +1,378 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #38251d;
+}
+
+/* Header */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #5b3028;
+    color: white;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.navigation {
+    display: flex;
+    gap: 25px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: white;
+}
+
+.navigation a.active {
+    color: #eac28a;
+    font-weight: bold;
+}
+
+.header-icons button {
+    padding: 8px 12px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* About Banner */
+
+.about-banner {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #f2dfca;
+}
+
+.about-banner h1 {
+    color: #5b3028;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.about-banner p {
+    color: #765b4d;
+    font-size: 16px;
+}
+
+
+/* Introduction */
+
+.about-intro {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 65px 8%;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    color: #5b3028;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #765b4d;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* Supplier Section */
+
+.supplier-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 8%;
+    background-color: #f5ebe2;
+}
+
+.supplier-content {
+    flex: 1;
+}
+
+.supplier-content h2 {
+    color: #5b3028;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.supplier-content p {
+    color: #765b4d;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.supplier-image {
+    flex: 1;
+}
+
+.supplier-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* What We Offer */
+
+.offer-section {
+    padding: 65px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: #5b3028;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #80695d;
+}
+
+.offer-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.offer-card {
+    flex: 1 1 250px;
+    padding: 30px 22px;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-6px);
+}
+
+.offer-icon {
+    font-size: 35px;
+    color: #a56b48;
+    margin-bottom: 15px;
+}
+
+.offer-card h3 {
+    color: #5b3028;
+    margin-bottom: 12px;
+}
+
+.offer-card p {
+    color: #80695d;
+    line-height: 1.6;
+}
+
+
+/* Mission Section */
+
+.mission-section {
+    text-align: center;
+    padding: 60px 15%;
+    background-color: #5b3028;
+    color: white;
+}
+
+.mission-section h2 {
+    color: #eac28a;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.mission-section p {
+    color: #eadbd2;
+    line-height: 1.8;
+}
+
+
+/* Call To Action */
+
+.about-cta {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #f2dfca;
+}
+
+.about-cta h2 {
+    color: #5b3028;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.about-cta p {
+    color: #765b4d;
+    margin-bottom: 25px;
+}
+
+.about-cta a {
+    display: inline-block;
+    background-color: #5b3028;
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+}
+
+.about-cta a:hover {
+    background-color: #8a4938;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #482a24;
+    color: #f5e9df;
+    padding: 45px 6% 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-container h2,
+.footer-container h3 {
+    color: #eac28a;
+    margin-bottom: 15px;
+}
+
+.footer-container h2 {
+    font-size: 30px;
+}
+
+.footer-about {
+    width: 25%;
+}
+
+.footer-about p {
+    line-height: 1.7;
+    color: #e9d8cc;
+}
+
+
+.footer-support,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer a {
+    color: #e9d8cc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer a:hover {
+    color: #eac28a;
+}
+
+.footer-bottom {
+    border-top: 1px solid #80635a;
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 13px;
+    color: #e9d8cc;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 800px) {
+
+    .about-intro,
+    .supplier-section {
+        flex-direction: column;
+    }
+
+    .about-image,
+    .about-content,
+    .supplier-content,
+    .supplier-image {
+        width: 100%;
+    }
+
+    .about-image img,
+    .supplier-image img {
+        height: 280px;
+    }
+
+    .mission-section {
+        padding: 50px 8%;
+    }
+
+    .footer-about {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .about-banner h1 {
+        font-size: 30px;
+    }
+
+    .about-intro,
+    .supplier-section {
+        padding: 40px 6%;
+    }
+
+}

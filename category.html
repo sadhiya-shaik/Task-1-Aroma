@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aroma | Categories</title>
+
+    
+    <link rel="stylesheet" href="styles/category.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">Aroma</div>
+
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="category.html" class="active">Categories</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-icons">
+            <button onclick="showCart()">
+                Cart <span id="cart-count">0</span>
+            </button>
+
+            <button onclick="showProfile()">Profile</button>
+        </div>
+
+    </header>
+
+
+    <!-- Category Banner -->
+    <section class="category-banner">
+
+        <h1>Explore Our Collection</h1>
+
+        <p>
+            Discover fragrances that match your personality
+            and style.
+        </p>
+
+    </section>
+
+
+    <!-- Search Bar -->
+    <section class="category-search">
+
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search perfumes by name or brand..."
+        >
+
+        <button id="search-btn">Search</button>
+
+    </section>
+
+
+    <!-- Main Category Section -->
+    <main class="category-container">
+
+
+        <!-- Filters -->
+        <aside class="filters">
+
+            <div class="filter-heading">
+                <h2>Filters</h2>
+                <button id="clear-filters">Clear All</button>
+            </div>
+
+
+            <!-- Brand Filter -->
+            <div class="filter-group">
+
+                <h3>Brands</h3>
+
+                <label>
+                    <input type="checkbox" class="brand-filter" value="Dior">
+                    Dior
+                </label>
+
+                <label>
+                    <input type="checkbox" class="brand-filter" value="Chanel">
+                    Chanel
+                </label>
+
+                <label>
+                    <input type="checkbox" class="brand-filter" value="Gucci">
+                    Gucci
+                </label>
+
+                <label>
+                    <input type="checkbox" class="brand-filter" value="Versace">
+                    Versace
+                </label>
+
+                <label>
+                    <input type="checkbox" class="brand-filter" value="YSL">
+                    YSL
+                </label>
+
+                <label>
+                    <input type="checkbox" class="brand-filter" value="Lattafa">
+                    Lattafa
+                </label>
+
+            </div>
+
+
+            <!-- Perfume Type Filter -->
+            <div class="filter-group">
+
+                <h3>Perfume Type</h3>
+
+                <label>
+                    <input type="checkbox" class="type-filter" value="Floral">
+                    Floral
+                </label>
+
+                <label>
+                    <input type="checkbox" class="type-filter" value="Woody">
+                    Woody
+                </label>
+
+                <label>
+                    <input type="checkbox" class="type-filter" value="Fresh">
+                    Fresh
+                </label>
+
+                <label>
+                    <input type="checkbox" class="type-filter" value="Oriental">
+                    Oriental
+                </label>
+
+            </div>
+
+
+            <!-- Price Filter -->
+            <div class="filter-group">
+
+                <h3>Price Range</h3>
+
+                <label>
+                    <input type="radio" name="price" value="all" checked>
+                    All Prices
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="1000">
+                    Below ₹1,000
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="3000">
+                    ₹1,000 – ₹3,000
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="5000">
+                    ₹3,000 – ₹5,000
+                </label>
+
+                <label>
+                    <input type="radio" name="price" value="above">
+                    Above ₹5,000
+                </label>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Products Section -->
+        <section class="products-section">
+
+            <div class="products-heading">
+
+                <div>
+                    <h2>All Perfumes</h2>
+                    <p id="product-count">0 products found</p>
+                </div>
+
+                <select id="sort-products">
+                    <option value="default">Sort By</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+
+            </div>
+
+
+            <!-- Product Cards -->
+            <div id="product-list" class="product-grid">
+
+                <!-- JavaScript displays products here -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+                <h2>Aroma</h2>
+
+                <p>
+                    Discover your signature fragrance with Aroma.
+                    Explore timeless scents and find the perfect
+                    fragrance for every occasion.
+                </p>
+            </div>
+
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="category.html">Categories</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+
+            <div class="footer-support">
+                <h3>Customer Support</h3>
+
+                <a href="#">Help Center</a>
+                <a href="#">Shipping Information</a>
+                <a href="#">Return Policy</a>
+                <a href="#">FAQs</a>
+            </div>
+
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+
+                <p>Email: support@aroma.com</p>
+                <p>Phone: +91 XXXXX XXXXX</p>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <p>© 2026 Aroma. All Rights Reserved.</p>
+            <p>Designed with elegance, inspired by fragrance.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="script/category.js"></script>
+
+</body>
+</html>
