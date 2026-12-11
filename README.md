@@ -107,6 +107,10 @@ This project is currently focused on developing the frontend using HTML, CSS, an
 
 ## Author
 
+Shaik Khaja Sadhiya
+
+---
+
 Developed as a web development project.
 
 ---
